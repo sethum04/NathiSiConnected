@@ -1,0 +1,7 @@
+images/ticket_*
+uploads/
+config.php
+ai_config.php
+*.tmp
+~$*
+Thumbs.db
